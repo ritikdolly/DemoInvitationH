@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="gpSky" x1="0" y1="0" x2="0" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B0D18"/>
+      <stop offset="45%" stop-color="#A43928"/>
+      <stop offset="85%" stop-color="#F4A261"/>
+      <stop offset="100%" stop-color="#5C1616"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#gpSky)"/>
+  <!-- Golden Setting Sun over Aravalli Hills -->
+  <circle cx="300" cy="275" r="78" fill="#FFF2B2" opacity="0.88"/>
+  <path d="M0 320 Q150 260 300 305 Q460 255 600 315 V450 H0 Z" fill="#4B0D18" opacity="0.8"/>
+  <!-- Palace Colonnade Arches -->
+  <path d="M0 0 H600 V450 H520 V160 C520 95, 420 95, 420 160 V450 H350 V160 C350 95, 250 95, 250 160 V450 H180 V160 C180 95, 80 95, 80 160 V450 H0 Z" fill="#2A050A"/>
+  <!-- Couple Holding Hands Under Central Arch -->
+  <circle cx="282" cy="252" r="15" fill="#180205"/>
+  <path d="M262 356 C262 288, 272 272, 286 272 C298 272, 304 295, 302 356 Z" fill="#180205"/>
+  <circle cx="322" cy="260" r="14" fill="#180205"/>
+  <path d="M300 356 C302 294, 310 278, 322 278 C336 278, 346 300, 352 356 Z" fill="#180205"/>
+  <!-- Flowing Crimson Chunari Dupatta in Sunset Breeze -->
+  <path d="M332 272 Q395 235 452 268 Q396 292 336 295 Z" fill="#C1121F" opacity="0.85"/>
+  <!-- Gold Frame -->
+  <rect x="14" y="14" width="572" height="422" stroke="#D4AF37" stroke-width="2" fill="none"/>
+</svg>

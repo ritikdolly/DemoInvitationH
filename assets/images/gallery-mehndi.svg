@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="gmeBg" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F3522"/>
+      <stop offset="55%" stop-color="#17452D"/>
+      <stop offset="100%" stop-color="#0A2316"/>
+    </linearGradient>
+    <linearGradient id="hennaGold" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2B2"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A7316"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#gmeBg)"/>
+  <!-- Emerald Cushion Mandala Background -->
+  <circle cx="300" cy="225" r="165" stroke="url(#hennaGold)" stroke-width="2" stroke-dasharray="5 5" opacity="0.6"/>
+  <circle cx="300" cy="225" r="135" stroke="url(#hennaGold)" stroke-width="1.5" opacity="0.5"/>
+  <!-- Stylized Mehndi Palms Side-by-Side with Intricate Henna Mandala -->
+  <path d="M180 390 L175 260 C172 225, 188 180, 198 180 C208 180, 212 225, 214 240 C216 190, 224 148, 236 148 C248 148, 250 200, 250 236 C254 185, 264 152, 276 154 C286 156, 284 210, 282 248 C292 212, 304 190, 314 196 C322 202, 308 265, 294 318 L286 390 Z" fill="#D9A177" stroke="#5C2014" stroke-width="2"/>
+  <path d="M314 390 L306 318 C292 265, 278 202, 286 196 C296 190, 308 212, 318 248 C316 210, 314 156, 324 154 C336 152, 346 185, 350 236 C350 200, 352 148, 364 148 C376 148, 384 190, 386 240 C388 225, 392 180, 402 180 C412 180, 428 225, 425 260 L420 390 Z" fill="#D9A177" stroke="#5C2014" stroke-width="2"/>
+  <!-- Henna Mandala & Paisley Designs on Palms -->
+  <circle cx="242" cy="300" r="24" stroke="#6B0F1A" stroke-width="2.5" fill="none"/>
+  <circle cx="242" cy="300" r="12" stroke="#6B0F1A" stroke-width="2" fill="#6B0F1A" fill-opacity="0.3"/>
+  <circle cx="358" cy="300" r="24" stroke="#6B0F1A" stroke-width="2.5" fill="none"/>
+  <circle cx="358" cy="300" r="12" stroke="#6B0F1A" stroke-width="2" fill="#6B0F1A" fill-opacity="0.3"/>
+  <!-- Green & Gold Bridal Bangles (Chooda) -->
+  <rect x="176" y="362" width="114" height="10" rx="4" fill="#17452D" stroke="#D4AF37" stroke-width="2"/>
+  <rect x="176" y="376" width="114" height="10" rx="4" fill="#800000" stroke="#D4AF37" stroke-width="2"/>
+  <rect x="310" y="362" width="114" height="10" rx="4" fill="#17452D" stroke="#D4AF37" stroke-width="2"/>
+  <rect x="310" y="376" width="114" height="10" rx="4" fill="#800000" stroke="#D4AF37" stroke-width="2"/>
+  <!-- Marigolds -->
+  <circle cx="105" cy="360" r="22" fill="#F59E0B"/>
+  <circle cx="495" cy="360" r="22" fill="#F59E0B"/>
+  <rect x="14" y="14" width="572" height="422" stroke="url(#hennaGold)" stroke-width="2"/>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="mandalaGold" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2B2"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A7316"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#mandalaGold)" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="200" cy="200" r="190" stroke-width="1.2" stroke-dasharray="6 6" opacity="0.5"/>
+    <circle cx="200" cy="200" r="172" stroke-width="1.6" opacity="0.75"/>
+    <circle cx="200" cy="200" r="154" stroke-width="0.9" opacity="0.5"/>
+    <circle cx="200" cy="200" r="118" stroke-width="1.4" opacity="0.75"/>
+    <circle cx="200" cy="200" r="78" stroke-width="1.2" opacity="0.65"/>
+    <circle cx="200" cy="200" r="42" stroke-width="1.4" opacity="0.8"/>
+    <circle cx="200" cy="200" r="14" fill="url(#mandalaGold)" opacity="0.7"/>
+    <!-- 16-petal outer lotus -->
+    <g id="petals16" opacity="0.85">
+      <path d="M200 28 C210 50, 210 68, 200 82 C190 68, 190 50, 200 28 Z" stroke-width="1.3"/>
+      <path d="M200 28 C210 50, 210 68, 200 82 C190 68, 190 50, 200 28 Z" stroke-width="1.3" transform="rotate(22.5 200 200)"/>
+      <path d="M200 28 C210 50, 210 68, 200 82 C190 68, 190 50, 200 28 Z" stroke-width="1.3" transform="rotate(45 200 200)"/>
+      <path d="M200 28 C210 50, 210 68, 200 82 C190 68, 190 50, 200 28 Z" stroke-width="1.3" transform="rotate(67.5 200 200)"/>
+      <path d="M200 28 C210 50, 210 68, 200 82 C190 68, 190 50, 200 28 Z" stroke-width="1.3" transform="rotate(90 200 200)"/>
+      <path d="M200 28 C210 50, 210 68, 200 82 C190 68, 190 50, 200 28 Z" stroke-width="1.3" transform="rotate(112.5 200 200)"/>
+      <path d="M200 28 C210 50, 210 68, 200 82 C190 68, 190 50, 200 28 Z" stroke-width="1.3" transform="rotate(135 200 200)"/>
+      <path d="M200 28 C210 50, 210 68, 200 82 C190 68, 190 50, 200 28 Z" stroke-width="1.3" transform="rotate(157.5 200 200)"/>
+      <path d="M200 28 C210 50, 210 68, 200 82 C190 68, 190 50, 200 28 Z" stroke-width="1.3" transform="rotate(180 200 200)"/>
+      <path d="M200 28 C210 50, 210 68, 200 82 C190 68, 190 50, 200 28 Z" stroke-width="1.3" transform="rotate(202.5 200 200)"/>
+      <path d="M200 28 C210 50, 210 68, 200 82 C190 68, 190 50, 200 28 Z" stroke-width="1.3" transform="rotate(225 200 200)"/>
+      <path d="M200 28 C210 50, 210 68, 200 82 C190 68, 190 50, 200 28 Z" stroke-width="1.3" transform="rotate(247.5 200 200)"/>
+      <path d="M200 28 C210 50, 210 68, 200 82 C190 68, 190 50, 200 28 Z" stroke-width="1.3" transform="rotate(270 200 200)"/>
+      <path d="M200 28 C210 50, 210 68, 200 82 C190 68, 190 50, 200 28 Z" stroke-width="1.3" transform="rotate(292.5 200 200)"/>
+      <path d="M200 28 C210 50, 210 68, 200 82 C190 68, 190 50, 200 28 Z" stroke-width="1.3" transform="rotate(315 200 200)"/>
+      <path d="M200 28 C210 50, 210 68, 200 82 C190 68, 190 50, 200 28 Z" stroke-width="1.3" transform="rotate(337.5 200 200)"/>
+    </g>
+    <!-- 8-petal inner lotus -->
+    <g opacity="0.9">
+      <path d="M200 82 C216 108, 216 132, 200 158 C184 132, 184 108, 200 82 Z" stroke-width="1.4"/>
+      <path d="M200 82 C216 108, 216 132, 200 158 C184 132, 184 108, 200 82 Z" stroke-width="1.4" transform="rotate(45 200 200)"/>
+      <path d="M200 82 C216 108, 216 132, 200 158 C184 132, 184 108, 200 82 Z" stroke-width="1.4" transform="rotate(90 200 200)"/>
+      <path d="M200 82 C216 108, 216 132, 200 158 C184 132, 184 108, 200 82 Z" stroke-width="1.4" transform="rotate(135 200 200)"/>
+      <path d="M200 82 C216 108, 216 132, 200 158 C184 132, 184 108, 200 82 Z" stroke-width="1.4" transform="rotate(180 200 200)"/>
+      <path d="M200 82 C216 108, 216 132, 200 158 C184 132, 184 108, 200 82 Z" stroke-width="1.4" transform="rotate(225 200 200)"/>
+      <path d="M200 82 C216 108, 216 132, 200 158 C184 132, 184 108, 200 82 Z" stroke-width="1.4" transform="rotate(270 200 200)"/>
+      <path d="M200 82 C216 108, 216 132, 200 158 C184 132, 184 108, 200 82 Z" stroke-width="1.4" transform="rotate(315 200 200)"/>
+    </g>
+  </g>
+</svg>

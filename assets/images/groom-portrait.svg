@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 460" fill="none">
+  <defs>
+    <linearGradient id="bgGroom" x1="0" y1="0" x2="0" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A0912"/>
+      <stop offset="55%" stop-color="#6B0F1A"/>
+      <stop offset="100%" stop-color="#2D0409"/>
+    </linearGradient>
+    <linearGradient id="goldG" x1="0" y1="0" x2="360" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2B2"/>
+      <stop offset="45%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#8F6B13"/>
+    </linearGradient>
+    <linearGradient id="sherwani" x1="180" y1="220" x2="180" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF8E7"/>
+      <stop offset="65%" stop-color="#EFE0BF"/>
+      <stop offset="100%" stop-color="#D7BE88"/>
+    </linearGradient>
+    <linearGradient id="skinG" x1="180" y1="130" x2="180" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D99B72"/>
+      <stop offset="100%" stop-color="#BC7C55"/>
+    </linearGradient>
+    <radialGradient id="auraG" cx="50%" cy="38%" r="45%">
+      <stop offset="0%" stop-color="#F5D76E" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#F5D76E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="360" height="460" fill="url(#bgGroom)"/>
+  <circle cx="180" cy="175" r="145" fill="url(#auraG)"/>
+  <!-- Jharokha Palace Arch Frame -->
+  <path d="M28 460 V170 C28 110, 95 72, 180 34 C265 72, 332 110, 332 170 V460" stroke="url(#goldG)" stroke-width="3" fill="#3B060D" fill-opacity="0.4"/>
+  <path d="M44 460 V176 C44 126, 104 92, 180 56 C256 92, 316 126, 316 176 V460" stroke="url(#goldG)" stroke-width="1.2" stroke-dasharray="5 5" opacity="0.7"/>
+  <!-- Sacred Halo behind Groom -->
+  <circle cx="180" cy="170" r="78" stroke="url(#goldG)" stroke-width="1.2" opacity="0.55"/>
+  <circle cx="180" cy="170" r="68" stroke="url(#goldG)" stroke-width="0.8" stroke-dasharray="3 4" opacity="0.45"/>
+  <!-- Shoulders & Royal Cream-Gold Sherwani -->
+  <path d="M62 460 C68 336, 102 272, 146 254 L180 278 L214 254 C258 272, 292 336, 298 460 Z" fill="url(#sherwani)" stroke="url(#goldG)" stroke-width="2"/>
+  <!-- Bandhgala Collar & Gold Embroidery -->
+  <path d="M148 254 Q180 268 212 254 L208 232 Q180 242 152 232 Z" fill="#FFF8E7" stroke="url(#goldG)" stroke-width="1.8"/>
+  <line x1="180" y1="264" x2="180" y2="455" stroke="url(#goldG)" stroke-width="2.5"/>
+  <circle cx="180" cy="288" r="4" fill="#800000" stroke="#D4AF37" stroke-width="1.5"/>
+  <circle cx="180" cy="318" r="4" fill="#800000" stroke="#D4AF37" stroke-width="1.5"/>
+  <circle cx="180" cy="348" r="4" fill="#800000" stroke="#D4AF37" stroke-width="1.5"/>
+  <circle cx="180" cy="378" r="4" fill="#800000" stroke="#D4AF37" stroke-width="1.5"/>
+  <!-- Royal Maroon & Gold Stole (Dupatta) -->
+  <path d="M114 274 C122 338, 130 400, 118 460 H84 C94 395, 92 325, 98 282 Z" fill="#800000" stroke="url(#goldG)" stroke-width="1.6"/>
+  <path d="M246 274 C238 338, 230 400, 242 460 H276 C266 395, 268 325, 262 282 Z" fill="#800000" stroke="url(#goldG)" stroke-width="1.6"/>
+  <!-- Pearl & Emerald Kantha Necklace -->
+  <path d="M145 262 Q180 315 215 262" stroke="#FFF8E7" stroke-width="3.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+  <path d="M138 268 Q180 335 222 268" stroke="#D4AF37" stroke-width="2"/>
+  <circle cx="180" cy="304" r="7" fill="#17452D" stroke="#D4AF37" stroke-width="1.8"/>
+  <!-- Neck & Head -->
+  <rect x="163" y="208" width="34" height="34" rx="12" fill="url(#skinG)"/>
+  <path d="M138 164 C138 134, 222 134, 222 164 C222 198, 202 224, 180 224 C158 224, 138 198, 138 164 Z" fill="url(#skinG)"/>
+  <!-- Ears -->
+  <ellipse cx="137" cy="174" rx="5.5" ry="10" fill="#C4845C"/>
+  <ellipse cx="223" cy="174" rx="5.5" ry="10" fill="#C4845C"/>
+  <!-- Eyes, Brows, Tilak, Smile -->
+  <path d="M153 164 Q162 159 170 164" stroke="#2B140C" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M190 164 Q198 159 207 164" stroke="#2B140C" stroke-width="2.4" stroke-linecap="round"/>
+  <ellipse cx="162" cy="173" rx="4.5" ry="3" fill="#2B140C"/>
+  <ellipse cx="198" cy="173" rx="4.5" ry="3" fill="#2B140C"/>
+  <path d="M180 171 V187 Q177 190 183 190" stroke="#9D603C" stroke-width="2" stroke-linecap="round"/>
+  <!-- Groom Beard & Mustache -->
+  <path d="M164 196 Q172 191 180 194 Q188 191 196 196" stroke="#2B140C" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M168 202 Q180 210 192 202" stroke="#7A2B26" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Kumkum Tilak -->
+  <path d="M178 148 H182 V159 H178 Z" fill="#C1121F"/>
+  <circle cx="180" cy="145" r="2" fill="#FFD166"/>
+  <!-- Royal Rajasthani Safa (Turban) -->
+  <path d="M126 154 C122 114, 152 94, 190 96 C224 98, 238 122, 232 154 C210 142, 150 142, 126 154 Z" fill="#800000" stroke="url(#goldG)" stroke-width="2"/>
+  <path d="M132 142 Q180 120 228 140" stroke="url(#goldG)" stroke-width="2.4"/>
+  <path d="M136 126 Q184 106 226 126" stroke="url(#goldG)" stroke-width="1.8"/>
+  <!-- Golden Kalgi Feather Plume -->
+  <path d="M196 112 C210 80, 234 72, 238 84 C228 96, 212 108, 196 112 Z" fill="url(#goldG)"/>
+  <circle cx="194" cy="116" r="7" fill="#17452D" stroke="#FFF2B2" stroke-width="2"/>
+</svg>

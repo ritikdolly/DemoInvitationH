@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" fill="none">
+  <defs>
+    <linearGradient id="kalashGold" x1="0" y1="0" x2="120" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2B2"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A7316"/>
+    </linearGradient>
+    <linearGradient id="leafG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D6A4F"/>
+      <stop offset="100%" stop-color="#17452D"/>
+    </linearGradient>
+  </defs>
+  <!-- Mango Leaves (Aamrapallav) -->
+  <path d="M60 44 C46 24, 30 16, 20 22 C28 36, 42 46, 60 50 Z" fill="url(#leafG)" stroke="#D4AF37" stroke-width="1"/>
+  <path d="M60 44 C74 24, 90 16, 100 22 C92 36, 78 46, 60 50 Z" fill="url(#leafG)" stroke="#D4AF37" stroke-width="1"/>
+  <path d="M60 46 C40 36, 22 40, 14 48 C26 56, 44 58, 60 54 Z" fill="url(#leafG)" stroke="#D4AF37" stroke-width="1"/>
+  <path d="M60 46 C80 36, 98 40, 106 48 C94 56, 76 58, 60 54 Z" fill="url(#leafG)" stroke="#D4AF37" stroke-width="1"/>
+  <!-- Sacred Coconut -->
+  <ellipse cx="60" cy="36" rx="16" ry="20" fill="#8D5524" stroke="#D4AF37" stroke-width="1.5"/>
+  <path d="M46 34 Q60 42 74 34" stroke="#C1121F" stroke-width="3"/>
+  <!-- Kalash Neck & Pot -->
+  <path d="M42 54 H78 L72 68 H48 Z" fill="url(#kalashGold)"/>
+  <path d="M48 68 C22 78, 22 120, 44 128 H76 C98 120, 98 78, 72 68 Z" fill="url(#kalashGold)"/>
+  <rect x="40" y="128" width="40" height="6" rx="3" fill="#9A7316"/>
+  <!-- Sacred Swastik on Kalash -->
+  <path d="M60 86 V108 M49 97 H71 M60 86 H70 M60 108 H50 M49 97 V87 M71 97 V107" stroke="#6B0F1A" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 460" fill="none">
+  <defs>
+    <linearGradient id="bgBride" x1="0" y1="0" x2="0" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A0912"/>
+      <stop offset="55%" stop-color="#6B0F1A"/>
+      <stop offset="100%" stop-color="#2D0409"/>
+    </linearGradient>
+    <linearGradient id="goldB" x1="0" y1="0" x2="360" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2B2"/>
+      <stop offset="45%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#8F6B13"/>
+    </linearGradient>
+    <linearGradient id="lehenga" x1="180" y1="220" x2="180" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9B111E"/>
+      <stop offset="55%" stop-color="#800000"/>
+      <stop offset="100%" stop-color="#4D0008"/>
+    </linearGradient>
+    <linearGradient id="skinB" x1="180" y1="130" x2="180" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5AE87"/>
+      <stop offset="100%" stop-color="#C88B63"/>
+    </linearGradient>
+    <radialGradient id="auraB" cx="50%" cy="38%" r="45%">
+      <stop offset="0%" stop-color="#F5D76E" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#F5D76E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="360" height="460" fill="url(#bgBride)"/>
+  <circle cx="180" cy="175" r="145" fill="url(#auraB)"/>
+  <!-- Jharokha Arch -->
+  <path d="M28 460 V170 C28 110, 95 72, 180 34 C265 72, 332 110, 332 170 V460" stroke="url(#goldB)" stroke-width="3" fill="#3B060D" fill-opacity="0.4"/>
+  <path d="M44 460 V176 C44 126, 104 92, 180 56 C256 92, 316 126, 316 176 V460" stroke="url(#goldB)" stroke-width="1.2" stroke-dasharray="5 5" opacity="0.7"/>
+  <!-- Sacred Halo -->
+  <circle cx="180" cy="170" r="78" stroke="url(#goldB)" stroke-width="1.2" opacity="0.55"/>
+  <!-- Bridal Veil (Odhni / Chunari) -->
+  <path d="M122 142 C90 215, 68 330, 62 460 H298 C292 330, 270 215, 238 142 C215 110, 145 110, 122 142 Z" fill="#8E0E1D" fill-opacity="0.88" stroke="url(#goldB)" stroke-width="2.5"/>
+  <!-- Hair -->
+  <path d="M134 166 C132 128, 228 128, 226 166 C220 144, 140 144, 134 166 Z" fill="#1E0E0A"/>
+  <!-- Bridal Lehenga & Choli -->
+  <path d="M76 460 C84 352, 114 274, 148 256 L180 282 L212 256 C246 274, 276 352, 284 460 Z" fill="url(#lehenga)" stroke="url(#goldB)" stroke-width="2"/>
+  <!-- Gold Zari Border on Chunari & Choli -->
+  <path d="M98 286 Q180 356 262 286" stroke="url(#goldB)" stroke-width="2.5" stroke-dasharray="4 4"/>
+  <path d="M148 256 Q180 296 212 256" stroke="url(#goldB)" stroke-width="2.2"/>
+  <!-- Kundan & Pearl Bridal Necklace (Rani Haar + Choker) -->
+  <path d="M150 236 Q180 250 210 236" stroke="url(#goldB)" stroke-width="5"/>
+  <path d="M142 256 Q180 302 218 256" stroke="#FFF8E7" stroke-width="3" stroke-dasharray="2 5" stroke-linecap="round"/>
+  <path d="M134 264 Q180 328 226 264" stroke="url(#goldB)" stroke-width="2.4"/>
+  <circle cx="180" cy="296" r="7" fill="#17452D" stroke="#FFF2B2" stroke-width="1.8"/>
+  <!-- Neck & Face -->
+  <rect x="166" y="206" width="28" height="32" rx="10" fill="url(#skinB)"/>
+  <path d="M141 164 C141 136, 219 136, 219 164 C219 198, 200 220, 180 220 C160 220, 141 198, 141 164 Z" fill="url(#skinB)"/>
+  <!-- Jhumka Earrings -->
+  <circle cx="137" cy="182" r="5" fill="url(#goldB)"/>
+  <path d="M131 195 L137 184 L143 195 Z" fill="url(#goldB)"/>
+  <circle cx="223" cy="182" r="5" fill="url(#goldB)"/>
+  <path d="M217 195 L223 184 L229 195 Z" fill="url(#goldB)"/>
+  <!-- Eyes, Brows, Bindi, Smile -->
+  <path d="M154 164 Q162 159 170 164" stroke="#2B140C" stroke-width="2" stroke-linecap="round"/>
+  <path d="M190 164 Q198 159 206 164" stroke="#2B140C" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="162" cy="172" rx="4.5" ry="2.8" fill="#2B140C"/>
+  <ellipse cx="198" cy="172" rx="4.5" ry="2.8" fill="#2B140C"/>
+  <path d="M180 171 V185 Q178 188 183 188" stroke="#A66945" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M169 199 Q180 207 191 199" stroke="#9B111E" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Red Bindi & Maang Tikka / Borla -->
+  <circle cx="180" cy="156" r="3.2" fill="#C1121F"/>
+  <line x1="180" y1="120" x2="180" y2="144" stroke="url(#goldB)" stroke-width="2"/>
+  <circle cx="180" cy="146" r="6" fill="url(#goldB)" stroke="#800000" stroke-width="1.2"/>
+  <!-- Traditional Nath (Nose Ring) -->
+  <circle cx="168" cy="190" r="10" stroke="url(#goldB)" stroke-width="1.6" fill="none"/>
+  <path d="M160 184 Q146 180 138 176" stroke="#FFF2B2" stroke-width="1" stroke-dasharray="2 2"/>
+  <!-- Garland around veil crown -->
+  <path d="M126 142 Q180 108 234 142" stroke="url(#goldB)" stroke-width="3.2"/>
+</svg>

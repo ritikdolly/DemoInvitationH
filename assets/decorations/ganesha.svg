@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" fill="none">
+  <defs>
+    <linearGradient id="goldGanesha" x1="0" y1="0" x2="240" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2B2"/>
+      <stop offset="35%" stop-color="#D4AF37"/>
+      <stop offset="70%" stop-color="#F5D76E"/>
+      <stop offset="100%" stop-color="#9A7316"/>
+    </linearGradient>
+    <radialGradient id="haloGlow" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#F5D76E" stop-opacity="0.32"/>
+      <stop offset="70%" stop-color="#D4AF37" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="120" cy="120" r="110" fill="url(#haloGlow)"/>
+  <!-- Subtle lotus aura ring -->
+  <circle cx="120" cy="120" r="96" stroke="url(#goldGanesha)" stroke-width="1" stroke-dasharray="4 6" opacity="0.55"/>
+  <!-- Mukut (Crown) -->
+  <path d="M98 48 C108 32, 132 32, 142 48 C134 52, 106 52, 98 48 Z" fill="url(#goldGanesha)"/>
+  <path d="M106 34 C112 22, 128 22, 134 34 C126 37, 114 37, 106 34 Z" fill="url(#goldGanesha)"/>
+  <path d="M115 21 C118 13, 122 13, 125 21 C122 23, 118 23, 115 21 Z" fill="url(#goldGanesha)"/>
+  <!-- Tilak -->
+  <path d="M116 62 C116 57, 124 57, 124 62 C124 70, 121 76, 120 79 C119 76, 116 70, 116 62 Z" fill="#FFF8E7" opacity="0.9"/>
+  <!-- Forehead & Flowing Trunk (Calligraphic style inspired by traditional card) -->
+  <path d="M92 78 C96 58, 136 52, 150 72 C156 82, 151 98, 138 104 C126 110, 124 124, 134 134 C143 142, 142 158, 128 164 C112 170, 96 158, 102 142 C106 132, 118 134, 118 144 C118 150, 112 152, 109 149 C114 156, 126 154, 130 146 C133 139, 126 132, 118 124 C108 114, 110 96, 126 90 C138 85, 139 74, 128 69 C116 64, 103 70, 92 78 Z" fill="url(#goldGanesha)"/>
+  <!-- Left & Right Ears -->
+  <path d="M88 76 C66 66, 52 84, 58 108 C63 128, 84 132, 92 114 C96 105, 92 92, 88 76 Z" fill="url(#goldGanesha)" opacity="0.92"/>
+  <path d="M72 86 C64 90, 64 106, 74 112" stroke="#6B0F1A" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M153 76 C175 66, 189 84, 183 108 C178 128, 157 132, 149 114 C145 105, 149 92, 153 76 Z" fill="url(#goldGanesha)" opacity="0.92"/>
+  <path d="M169 86 C177 90, 177 106, 167 112" stroke="#6B0F1A" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Eyes & Tusks -->
+  <path d="M99 84 C104 80, 111 81, 114 85" stroke="#6B0F1A" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M128 84 C132 80, 139 81, 142 85" stroke="#6B0F1A" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M96 112 C90 120, 94 128, 102 126" stroke="url(#goldGanesha)" stroke-width="4" stroke-linecap="round"/>
+  <!-- Sacred Body Curves & Lotus Base -->
+  <path d="M76 168 C94 154, 146 154, 164 168 C154 184, 86 184, 76 168 Z" fill="url(#goldGanesha)" opacity="0.88"/>
+  <!-- Lotus Petals Base -->
+  <path d="M120 186 C110 198, 110 212, 120 220 C130 212, 130 198, 120 186 Z" fill="url(#goldGanesha)"/>
+  <path d="M96 184 C84 194, 88 210, 102 214 C106 202, 104 190, 96 184 Z" fill="url(#goldGanesha)" opacity="0.85"/>
+  <path d="M144 184 C156 194, 152 210, 138 214 C134 202, 136 190, 144 184 Z" fill="url(#goldGanesha)" opacity="0.85"/>
+  <path d="M72 180 C62 192, 68 206, 84 206 C86 196, 82 186, 72 180 Z" fill="url(#goldGanesha)" opacity="0.7"/>
+  <path d="M168 180 C178 192, 172 206, 156 206 C154 196, 158 186, 168 180 Z" fill="url(#goldGanesha)" opacity="0.7"/>
+  <!-- Swastik Accent -->
+  <path d="M120 230 V244 M113 237 H127 M120 230 H127 M120 244 H113 M113 237 V230 M127 237 V244" stroke="url(#goldGanesha)" stroke-width="2" stroke-linecap="round"/>
+</svg>

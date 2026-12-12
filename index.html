@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>शुभ विवाह निमंत्रण | आयुष एवं काव्या</title>
+  <meta name="description" content="आयुष शर्मा एवं काव्या वर्मा के शुभ विवाह समारोह का सस्नेह पारंपरिक डिजिटल निमंत्रण पत्र - १५ फरवरी २०२७, जयपुर, राजस्थान।" />
+  <meta name="theme-color" content="#6B0F1A" />
+
+  <!-- Google Fonts for Devanagari Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Mukta:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700;800&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="envelope-locked">
+  <!-- Ambient Falling Marigold Petals & Floating Golden Particles Canvas -->
+  <canvas id="ambient-particles-canvas" class="ambient-canvas" aria-hidden="true"></canvas>
+  <div id="petal-layer" class="petal-layer" aria-hidden="true"></div>
+
+  <!-- Background Audio Element (User-Interaction Controlled) -->
+  <audio id="wedding-music" loop preload="auto">
+    <source src="assets/music/bhojpuri-vivah-dhun.wav" type="audio/wav" />
+  </audio>
+
+  <!-- Floating Music & Sound Control -->
+  <div class="music-controls" role="region" aria-label="संगीत नियंत्रण">
+    <button id="music-toggle-btn" class="music-pill" type="button" aria-pressed="false" aria-label="संगीत चलाएं या रोकें">
+      <span class="music-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M9 18V5l12-2v13" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="6" cy="18" r="3"/>
+          <circle cx="18" cy="16" r="3"/>
+        </svg>
+      </span>
+      <span id="music-toggle-label">संगीत चलाएं</span>
+      <span class="music-equalizer" aria-hidden="true">
+        <i></i><i></i><i></i>
+      </span>
+    </button>
+    <button id="mute-toggle-btn" class="mute-circle" type="button" aria-pressed="false" aria-label="ध्वनि मूक करें" title="ध्वनि मूक/चालू करें">
+      <svg id="icon-sound-on" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" stroke-linejoin="round"/>
+        <path d="M15.54 8.46a5 5 0 0 1 0 7.07" stroke-linecap="round"/>
+        <path d="M19.07 4.93a10 10 0 0 1 0 14.14" stroke-linecap="round"/>
+      </svg>
+      <svg id="icon-sound-off" class="is-hidden" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" stroke-linejoin="round"/>
+        <line x1="23" y1="9" x2="17" y2="15" stroke-linecap="round"/>
+        <line x1="17" y1="9" x2="23" y2="15" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Sticky Royal Header Navigation (Appears after Opening Invitation) -->
+  <header id="site-header" class="site-header" aria-label="मुख्य नेविगेशन">
+    <nav class="nav-inner">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-swastik" aria-hidden="true">ॐ</span>
+        <span id="nav-couple-title">आयुष एवं काव्या</span>
+      </a>
+      <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="मेनू खोलें">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#hero">शुभ विवाह</a></li>
+        <li><a href="#ganesh-vandana">गणेश वंदना</a></li>
+        <li><a href="#family">परिवार</a></li>
+        <li><a href="#events">कार्यक्रम</a></li>
+        <li><a href="#journey">हमारा सफर</a></li>
+        <li><a href="#venue">विवाह स्थल</a></li>
+        <li><a href="#gallery">यादगार पल</a></li>
+        <li><a href="#rsvp" class="nav-cta">स्वीकृति दें</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- =========================================================
+       SECTION 1 / OPENING: निमंत्रण पत्र का शुभारंभ (Royal Envelope)
+       ========================================================= -->
+  <section id="opening-overlay" class="opening-overlay" aria-label="निमंत्रण पत्र का शुभारंभ">
+    <div class="opening-mandala-bg" aria-hidden="true">
+      <img src="assets/decorations/mandala.svg" alt="" />
+    </div>
+
+    <!-- Corner Zari Flourishes -->
+    <img src="assets/decorations/corner-flourish.svg" alt="" class="corner-ornament corner-tl" aria-hidden="true" />
+    <img src="assets/decorations/corner-flourish.svg" alt="" class="corner-ornament corner-tr" aria-hidden="true" />
+    <img src="assets/decorations/corner-flourish.svg" alt="" class="corner-ornament corner-bl" aria-hidden="true" />
+    <img src="assets/decorations/corner-flourish.svg" alt="" class="corner-ornament corner-br" aria-hidden="true" />
+
+    <div class="opening-stage">
+      <p class="opening-mantra">॥ श्री गणेशाय नमः ॥</p>
+
+      <!-- Interactive Traditional Red & Gold Envelope -->
+      <div id="royal-envelope" class="royal-envelope" role="region" aria-label="पारंपरिक विवाह निमंत्रण लिफाफा">
+        <div class="envelope-shadow"></div>
+
+        <!-- Inner Golden Invitation Card that slides upward on open -->
+        <div id="envelope-inner-card" class="envelope-inner-card">
+          <div class="inner-card-border">
+            <img src="assets/decorations/ganesha.svg" alt="भगवान श्री गणेश की कलात्मक आकृति" class="inner-ganesha-img" />
+            <p class="inner-card-mantra">॥ श्री गणेशाय नमः ॥</p>
+            <h2 class="inner-card-title">शुभ विवाह निमंत्रण</h2>
+            <p class="inner-card-names" id="envelope-couple-names">आयुष शर्मा एवं काव्या वर्मा</p>
+            <p class="inner-card-date" id="envelope-wedding-date">१५ फरवरी २०२७ • जयपुर</p>
+          </div>
+        </div>
+
+        <!-- Envelope Body & Pocket -->
+        <div class="envelope-back"></div>
+        <div class="envelope-pocket-left"></div>
+        <div class="envelope-pocket-right"></div>
+        <div class="envelope-pocket-bottom">
+          <div class="envelope-zari-trim"></div>
+          <div class="envelope-front-copy">
+            <span class="envelope-kalash-row" aria-hidden="true">
+              <img src="assets/decorations/kalash.svg" alt="" class="mini-kalash" />
+            </span>
+            <h1 class="envelope-heading">शुभ विवाह</h1>
+            <p class="envelope-subheading">सप्रेम सादर आमंत्रण</p>
+          </div>
+        </div>
+
+        <!-- Top Flap with Wax & Gold Ganesh Seal -->
+        <div id="envelope-flap" class="envelope-flap">
+          <div class="flap-gold-lining"></div>
+          <div id="envelope-seal" class="envelope-seal" aria-hidden="true">
+            <span class="seal-ring"></span>
+            <span class="seal-om">श्री</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="opening-cta-wrap">
+        <button id="open-invitation-btn" class="btn-royal-gold" type="button">
+          <span class="btn-shimmer" aria-hidden="true"></span>
+          <span class="btn-text">निमंत्रण पत्र खोलें</span>
+        </button>
+        <p class="opening-hint">मधुर शहनाई की धुन एवं पावन आमंत्रण के लिए स्पर्श करें</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MAIN INVITATION EXPERIENCE
+       ========================================================= -->
+  <main id="main-invitation" class="main-invitation" tabindex="-1">
+
+    <!-- SECTION 2: MAIN WEDDING HERO – मंगल विवाह -->
+    <section id="hero" class="hero-section">
+      <!-- Parallax Palace Background -->
+      <div class="hero-palace-bg" id="hero-palace-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <!-- Top Toran Garland -->
+      <div class="hero-toran" aria-hidden="true">
+        <img src="assets/decorations/toran.svg" alt="" />
+      </div>
+
+      <!-- Rotating Mandala Aura -->
+      <div class="hero-mandala" aria-hidden="true">
+        <img src="assets/decorations/mandala.svg" alt="" class="mandala-spin" />
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-jharokha-card zari-frame">
+          <!-- Decorative Corner Motifs -->
+          <img src="assets/decorations/corner-flourish.svg" alt="" class="card-corner tl" aria-hidden="true" />
+          <img src="assets/decorations/corner-flourish.svg" alt="" class="card-corner tr" aria-hidden="true" />
+          <img src="assets/decorations/corner-flourish.svg" alt="" class="card-corner bl" aria-hidden="true" />
+          <img src="assets/decorations/corner-flourish.svg" alt="" class="card-corner br" aria-hidden="true" />
+
+          <div class="hero-kalash-pair" aria-hidden="true">
+            <img src="assets/decorations/kalash.svg" alt="" class="hero-kalash" />
+            <span class="hero-ganesh-emblem">
+              <img src="assets/decorations/ganesha.svg" alt="भगवान श्री गणेश" />
+            </span>
+            <img src="assets/decorations/kalash.svg" alt="" class="hero-kalash" />
+          </div>
+
+          <p class="hero-mantra">श्री गणेशाय नमः</p>
+          <p class="hero-invocation">परमपिता परमेश्वर की असीम अनुकंपा एवं आप सभी के स्नेहाशीर्वाद से</p>
+
+          <p class="hero-label">हमारे प्रिय</p>
+
+          <div class="couple-display">
+            <h2 class="couple-name gold-foil-text" id="hero-groom-name">आयुष शर्मा</h2>
+            <span class="couple-conjunction">एवं</span>
+            <h2 class="couple-name gold-foil-text" id="hero-bride-name">काव्या वर्मा</h2>
+          </div>
+
+          <p class="hero-marriage-phrase">का शुभ विवाह</p>
+
+          <div class="hero-divider" aria-hidden="true">
+            <span></span>
+            <img src="assets/decorations/peacock.svg" alt="" />
+            <span></span>
+          </div>
+
+          <h1 class="hero-main-heading">शुभ विवाह समारोह</h1>
+          <p class="hero-tagline">दो दिलों का मिलन, दो परिवारों का संगम</p>
+
+          <div class="hero-meta-badges">
+            <div class="meta-badge">
+              <span class="meta-icon" aria-hidden="true">🪔</span>
+              <span id="hero-date-text">दिनांक: १५ फरवरी २०२७</span>
+            </div>
+            <div class="meta-badge">
+              <span class="meta-icon" aria-hidden="true">🏰</span>
+              <span id="hero-place-text">स्थान: जयपुर, राजस्थान</span>
+            </div>
+          </div>
+
+          <a href="#ganesh-vandana" class="scroll-down-cue" aria-label="नीचे स्क्रॉल करें">
+            <span>शुभ आमंत्रण पढ़ें</span>
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: GANESH VANDANA – श्री गणेश वंदना -->
+    <section id="ganesh-vandana" class="section vandana-section">
+      <div class="container">
+        <div class="temple-arch-panel zari-frame reveal-section">
+          <div class="temple-top-bells" aria-hidden="true">
+            <span class="temple-bell"></span>
+            <span class="temple-bell bell-center"></span>
+            <span class="temple-bell"></span>
+          </div>
+
+          <div class="vandana-header">
+            <span class="section-kicker">प्रथम वंदना</span>
+            <h2 class="section-title">श्री गणेश वंदना</h2>
+          </div>
+
+          <div class="vandana-showcase">
+            <!-- Animated Left Brass Diya -->
+            <div class="diya-holder" aria-hidden="true">
+              <div class="diya-svg-wrap">
+                <svg viewBox="0 0 100 120" class="diya-svg">
+                  <defs>
+                    <radialGradient id="flameGlowL" cx="50%" cy="45%" r="50%">
+                      <stop offset="0%" stop-color="#FFF9C4" stop-opacity="0.95"/>
+                      <stop offset="45%" stop-color="#FFB703" stop-opacity="0.5"/>
+                      <stop offset="100%" stop-color="#FB8500" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <circle cx="50" cy="40" r="34" fill="url(#flameGlowL)" class="diya-aura"/>
+                  <path d="M50 14 C60 32, 62 46, 50 54 C38 46, 40 32, 50 14 Z" fill="#FB8500" class="diya-flame-outer"/>
+                  <path d="M50 24 C56 36, 56 46, 50 52 C44 46, 44 36, 50 24 Z" fill="#FFF3B0" class="diya-flame-inner"/>
+                  <path d="M16 64 C24 88, 76 88, 84 64 Q50 74 16 64 Z" fill="#D4AF37" stroke="#8F6B13" stroke-width="2"/>
+                  <ellipse cx="50" cy="64" rx="34" ry="8" fill="#800000" stroke="#D4AF37" stroke-width="1.5"/>
+                  <rect x="38" y="84" width="24" height="8" rx="3" fill="#B58328"/>
+                  <ellipse cx="50" cy="94" rx="22" ry="5" fill="#9A7316"/>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Central Ganesha Artwork -->
+            <div class="vandana-ganesha-frame">
+              <img src="assets/decorations/mandala.svg" alt="" class="vandana-halo mandala-spin-slow" aria-hidden="true" />
+              <img src="assets/decorations/ganesha.svg" alt="विघ्नहर्ता भगवान श्री गणेश जी" class="vandana-ganesha-art" />
+            </div>
+
+            <!-- Animated Right Brass Diya -->
+            <div class="diya-holder" aria-hidden="true">
+              <div class="diya-svg-wrap">
+                <svg viewBox="0 0 100 120" class="diya-svg">
+                  <circle cx="50" cy="40" r="34" fill="url(#flameGlowL)" class="diya-aura"/>
+                  <path d="M50 14 C60 32, 62 46, 50 54 C38 46, 40 32, 50 14 Z" fill="#FB8500" class="diya-flame-outer"/>
+                  <path d="M50 24 C56 36, 56 46, 50 52 C44 46, 44 36, 50 24 Z" fill="#FFF3B0" class="diya-flame-inner"/>
+                  <path d="M16 64 C24 88, 76 88, 84 64 Q50 74 16 64 Z" fill="#D4AF37" stroke="#8F6B13" stroke-width="2"/>
+                  <ellipse cx="50" cy="64" rx="34" ry="8" fill="#800000" stroke="#D4AF37" stroke-width="1.5"/>
+                  <rect x="38" y="84" width="24" height="8" rx="3" fill="#B58328"/>
+                  <ellipse cx="50" cy="94" rx="22" ry="5" fill="#9A7316"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <blockquote class="sanskrit-shloka">
+            <p>वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।</p>
+            <p>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</p>
+          </blockquote>
+
+          <p class="vandana-message">
+            प्रथम पूज्य भगवान श्री गणेश जी के शुभ आशीर्वाद से हम अपने परिवार के इस मांगलिक अवसर पर आपको सादर आमंत्रित करते हैं।
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: FAMILY INTRODUCTION – परिवार का परिचय -->
+    <section id="family" class="section family-section">
+      <div class="container">
+        <div class="section-heading-wrap reveal-section">
+          <span class="section-kicker">स्नेही परिजन</span>
+          <h2 class="section-title">परिवार का परिचय</h2>
+          <div class="ornate-divider" aria-hidden="true"><span></span><i>❖</i><span></span></div>
+        </div>
+
+        <div class="family-grid">
+          <!-- Groom Side Card -->
+          <article class="family-card jharokha-card reveal-left">
+            <img src="assets/decorations/corner-flourish.svg" alt="" class="card-corner tl" aria-hidden="true" />
+            <img src="assets/decorations/corner-flourish.svg" alt="" class="card-corner tr" aria-hidden="true" />
+            <div class="family-badge">वर पक्ष</div>
+            <div class="portrait-frame">
+              <img src="assets/images/groom-portrait.svg" alt="वर आयुष शर्मा का पारंपरिक चित्र" loading="lazy" />
+            </div>
+            <h3 class="family-person-name" id="family-groom-name">आयुष शर्मा</h3>
+            <p class="family-parentage" id="family-groom-parents">सुपुत्र श्री राजेश शर्मा एवं श्रीमती सुनीता शर्मा</p>
+            <p class="family-city" id="family-groom-origin">निवासी: सिविल लाइन्स, जयपुर</p>
+            <div class="family-peacock-accent" aria-hidden="true">
+              <img src="assets/decorations/peacock.svg" alt="" />
+            </div>
+          </article>
+
+          <!-- Sacred Union Crest Between Cards -->
+          <div class="union-crest" aria-hidden="true">
+            <div class="crest-circle">
+              <span>शुभ</span>
+              <strong>परिणय</strong>
+            </div>
+          </div>
+
+          <!-- Bride Side Card -->
+          <article class="family-card jharokha-card reveal-right">
+            <img src="assets/decorations/corner-flourish.svg" alt="" class="card-corner tl" aria-hidden="true" />
+            <img src="assets/decorations/corner-flourish.svg" alt="" class="card-corner tr" aria-hidden="true" />
+            <div class="family-badge badge-bride">वधू पक्ष</div>
+            <div class="portrait-frame">
+              <img src="assets/images/bride-portrait.svg" alt="वधू काव्या वर्मा का पारंपरिक चित्र" loading="lazy" />
+            </div>
+            <h3 class="family-person-name" id="family-bride-name">काव्या वर्मा</h3>
+            <p class="family-parentage" id="family-bride-parents">सुपुत्री श्री अमित वर्मा एवं श्रीमती पूजा वर्मा</p>
+            <p class="family-city" id="family-bride-origin">निवासी: मालवीय नगर, जयपुर</p>
+            <div class="family-peacock-accent mirror" aria-hidden="true">
+              <img src="assets/decorations/peacock.svg" alt="" />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: WEDDING EVENTS – मांगलिक कार्यक्रम -->
+    <section id="events" class="section events-section">
+      <div class="container">
+        <div class="section-heading-wrap reveal-section">
+          <span class="section-kicker">शुभ मुहूर्त एवं उत्सव</span>
+          <h2 class="section-title">मांगलिक कार्यक्रम</h2>
+          <p class="section-subtitle">आपकी स्नेहमयी उपस्थिति से प्रत्येक उत्सव की शोभा बढ़ेगी</p>
+          <div class="ornate-divider" aria-hidden="true"><span></span><i>❖</i><span></span></div>
+        </div>
+
+        <div id="events-grid" class="events-grid">
+          <!-- Rendered dynamically from WEDDING_CONFIG.events with semantic fallback -->
+          <article class="event-card event-haldi">
+            <div class="event-illustration" aria-hidden="true">
+              <svg viewBox="0 0 80 80" fill="none">
+                <circle cx="40" cy="40" r="36" fill="#E8A317" fill-opacity="0.18" stroke="#D4AF37" stroke-width="1.5"/>
+                <path d="M20 44 C20 58, 60 58, 60 44 Z" fill="#D4AF37"/>
+                <ellipse cx="40" cy="44" rx="20" ry="6" fill="#F59E0B"/>
+                <circle cx="30" cy="30" r="6" fill="#FBBF24"/>
+                <circle cx="50" cy="28" r="5" fill="#F59E0B"/>
+                <circle cx="40" cy="24" r="7" fill="#FDE68A"/>
+              </svg>
+            </div>
+            <h3 class="event-title">१. हल्दी समारोह</h3>
+            <ul class="event-details">
+              <li><span>दिनांक:</span> १३ फरवरी २०२७</li>
+              <li><span>समय:</span> प्रातः १०:०० बजे</li>
+              <li><span>स्थान:</span> रॉयल गार्डन पैलेस</li>
+            </ul>
+          </article>
+
+          <article class="event-card event-mehndi">
+            <div class="event-illustration" aria-hidden="true">
+              <svg viewBox="0 0 80 80" fill="none">
+                <circle cx="40" cy="40" r="36" fill="#17452D" fill-opacity="0.22" stroke="#D4AF37" stroke-width="1.5"/>
+                <path d="M40 16 C52 28, 56 48, 40 62 C24 48, 28 28, 40 16 Z" stroke="#D4AF37" stroke-width="2" fill="#2D6A4F" fill-opacity="0.5"/>
+                <circle cx="40" cy="42" r="7" stroke="#FFF2B2" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="event-title">२. मेहंदी समारोह</h3>
+            <ul class="event-details">
+              <li><span>दिनांक:</span> १३ फरवरी २०२७</li>
+              <li><span>समय:</span> सायं ०५:०० बजे</li>
+              <li><span>स्थान:</span> रॉयल गार्डन पैलेस</li>
+            </ul>
+          </article>
+
+          <article class="event-card event-sangeet">
+            <div class="event-illustration" aria-hidden="true">
+              <svg viewBox="0 0 80 80" fill="none">
+                <circle cx="40" cy="40" r="36" fill="#800000" fill-opacity="0.22" stroke="#D4AF37" stroke-width="1.5"/>
+                <ellipse cx="26" cy="44" rx="8" ry="13" fill="#D4AF37" fill-opacity="0.8"/>
+                <ellipse cx="54" cy="44" rx="8" ry="13" fill="#D4AF37" fill-opacity="0.8"/>
+                <rect x="26" y="31" width="28" height="26" fill="#9B111E" stroke="#FFF2B2" stroke-width="1.5"/>
+                <path d="M26 36 L54 52 M26 52 L54 36" stroke="#FFF2B2" stroke-width="1.2"/>
+              </svg>
+            </div>
+            <h3 class="event-title">३. संगीत संध्या</h3>
+            <ul class="event-details">
+              <li><span>दिनांक:</span> १४ फरवरी २०२७</li>
+              <li><span>समय:</span> सायं ०७:०० बजे</li>
+              <li><span>स्थान:</span> ग्रैंड रॉयल बैंक्वेट</li>
+            </ul>
+          </article>
+
+          <article class="event-card event-vivah">
+            <div class="event-illustration" aria-hidden="true">
+              <svg viewBox="0 0 80 80" fill="none">
+                <circle cx="40" cy="40" r="36" fill="#6B0F1A" fill-opacity="0.26" stroke="#D4AF37" stroke-width="1.5"/>
+                <polygon points="24,52 56,52 50,62 30,62" fill="#D4AF37"/>
+                <path d="M40 22 C50 34, 52 48, 40 52 C28 48, 30 34, 40 22 Z" fill="#F97316"/>
+                <path d="M40 31 C45 39, 46 47, 40 50 C34 47, 35 39, 40 31 Z" fill="#FEF08A"/>
+              </svg>
+            </div>
+            <h3 class="event-title">४. शुभ विवाह</h3>
+            <ul class="event-details">
+              <li><span>दिनांक:</span> १५ फरवरी २०२७</li>
+              <li><span>समय:</span> सायं ०७:०० बजे</li>
+              <li><span>स्थान:</span> रॉयल हेरिटेज पैलेस, जयपुर</li>
+            </ul>
+          </article>
+
+          <article class="event-card event-ashirwad">
+            <div class="event-illustration" aria-hidden="true">
+              <svg viewBox="0 0 80 80" fill="none">
+                <circle cx="40" cy="40" r="36" fill="#D4AF37" fill-opacity="0.16" stroke="#D4AF37" stroke-width="1.5"/>
+                <path d="M28 32 H52 L48 38 H32 Z" fill="#D4AF37"/>
+                <path d="M32 38 C18 44, 18 62, 32 64 H48 C62 62, 62 44, 48 38 Z" fill="#D4AF37"/>
+                <circle cx="40" cy="24" r="8" fill="#17452D" stroke="#FFF2B2" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="event-title">५. आशीर्वाद एवं स्वागत समारोह</h3>
+            <ul class="event-details">
+              <li><span>दिनांक:</span> १६ फरवरी २०२७</li>
+              <li><span>समय:</span> सायं ०७:३० बजे</li>
+              <li><span>स्थान:</span> रॉयल हेरिटेज पैलेस, जयपुर</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: WEDDING COUNTDOWN – शुभ विवाह की उलटी गिनती -->
+    <section id="countdown" class="section countdown-section">
+      <div class="countdown-mandala-left" aria-hidden="true">
+        <img src="assets/decorations/mandala.svg" alt="" class="mandala-spin-slow" />
+      </div>
+      <div class="countdown-mandala-right" aria-hidden="true">
+        <img src="assets/decorations/mandala.svg" alt="" class="mandala-spin-slow" />
+      </div>
+
+      <div class="container">
+        <div class="countdown-panel zari-frame reveal-section">
+          <span class="section-kicker">प्रतीक्षा पावन मिलन की</span>
+          <h2 class="section-title">शुभ घड़ी आने में शेष</h2>
+          <p class="countdown-target-label">१५ फरवरी २०२७ • सायं ७:०० बजे (भारतीय मानक समय)</p>
+
+          <div class="countdown-grid" role="timer" aria-live="polite">
+            <div class="countdown-box">
+              <span id="cd-days" class="cd-number">००</span>
+              <span class="cd-label">दिन</span>
+            </div>
+            <div class="countdown-box">
+              <span id="cd-hours" class="cd-number">००</span>
+              <span class="cd-label">घंटे</span>
+            </div>
+            <div class="countdown-box">
+              <span id="cd-minutes" class="cd-number">००</span>
+              <span class="cd-label">मिनट</span>
+            </div>
+            <div class="countdown-box">
+              <span id="cd-seconds" class="cd-number">००</span>
+              <span class="cd-label">सेकंड</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: WEDDING JOURNEY – प्रेम की सुंदर कहानी -->
+    <section id="journey" class="section journey-section">
+      <div class="container">
+        <div class="section-heading-wrap reveal-section">
+          <span class="section-kicker">हमारी अनमोल दास्ताँ</span>
+          <h2 class="section-title">एक नए सफर की शुरुआत</h2>
+          <div class="ornate-divider" aria-hidden="true"><span></span><i>❖</i><span></span></div>
+        </div>
+
+        <div id="journey-timeline" class="journey-timeline">
+          <div class="timeline-stem" aria-hidden="true"></div>
+
+          <article class="timeline-item left">
+            <div class="timeline-floral-node" aria-hidden="true">✿</div>
+            <div class="timeline-card">
+              <span class="timeline-date">जनवरी २०२३</span>
+              <h3 class="timeline-title">पहली मुलाकात</h3>
+              <p class="timeline-desc">जयपुर की सुनहरी शाम में पहली अनजान मुलाकात, जो जीवन भर के सुंदर साथ की नींव बन गई।</p>
+            </div>
+          </article>
+
+          <article class="timeline-item right">
+            <div class="timeline-floral-node" aria-hidden="true">✿</div>
+            <div class="timeline-card">
+              <span class="timeline-date">जून २०२३</span>
+              <h3 class="timeline-title">दोस्ती का खूबसूरत रिश्ता</h3>
+              <p class="timeline-desc">लंबी बातों, मुस्कान और विश्वास ने हमारी दोस्ती को जीवन के सबसे प्यारे रिश्ते में बदल दिया।</p>
+            </div>
+          </article>
+
+          <article class="timeline-item left">
+            <div class="timeline-floral-node" aria-hidden="true">✿</div>
+            <div class="timeline-card">
+              <span class="timeline-date">दिसंबर २०२६</span>
+              <h3 class="timeline-title">सगाई</h3>
+              <p class="timeline-desc">दोनों परिवारों के स्नेह एवं आशीर्वाद से हमने जीवनभर साथ चलने का पावन संकल्प लिया।</p>
+            </div>
+          </article>
+
+          <article class="timeline-item right">
+            <div class="timeline-floral-node" aria-hidden="true">✿</div>
+            <div class="timeline-card">
+              <span class="timeline-date">फरवरी २०२७</span>
+              <h3 class="timeline-title">शुभ विवाह</h3>
+              <p class="timeline-desc">अग्नि के सात फेरों के साथ दो दिलों और दो परिवारों का पावन संगम।</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: WEDDING VENUE – विवाह स्थल -->
+    <section id="venue" class="section venue-section">
+      <div class="container">
+        <div class="section-heading-wrap reveal-section">
+          <span class="section-kicker">स्वागत एवं स्थान</span>
+          <h2 class="section-title">आपकी उपस्थिति हमारा सौभाग्य</h2>
+          <div class="ornate-divider" aria-hidden="true"><span></span><i>❖</i><span></span></div>
+        </div>
+
+        <div class="venue-grid">
+          <div class="venue-showcase-card zari-frame reveal-left">
+            <div class="venue-image-wrap">
+              <img src="assets/images/venue-palace.svg" alt="रॉयल हेरिटेज पैलेस, जयपुर का भव्य दृश्य" loading="lazy" />
+            </div>
+            <div class="venue-info">
+              <h3 class="venue-name" id="venue-name">रॉयल हेरिटेज पैलेस</h3>
+              <p class="venue-address" id="venue-address">जयपुर, राजस्थान, भारत</p>
+              <p class="venue-note">राजस्थानी स्थापत्य कला और शाही आतिथ्य से सुसज्जित पावन विवाह स्थल</p>
+              <a id="venue-directions-btn" class="btn-royal-gold venue-btn" href="https://www.google.com/maps/search/?api=1&query=Jaipur+Rajasthan+India" target="_blank" rel="noopener noreferrer">
+                <span class="btn-shimmer" aria-hidden="true"></span>
+                <span>रास्ता देखें</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="venue-map-card zari-frame reveal-right">
+            <div class="map-frame-header">
+              <span aria-hidden="true">📍</span>
+              <span>विवाह स्थल का मानचित्र</span>
+            </div>
+            <div class="map-embed-wrap">
+              <iframe
+                title="रॉयल हेरिटेज पैलेस जयपुर मानचित्र"
+                src="https://www.google.com/maps?q=Jaipur,Rajasthan,India&hl=hi&z=12&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: PHOTO GALLERY – यादगार पल -->
+    <section id="gallery" class="section gallery-section">
+      <div class="container">
+        <div class="section-heading-wrap reveal-section">
+          <span class="section-kicker">सुनहरी स्मृतियाँ</span>
+          <h2 class="section-title">हमारे खूबसूरत पल</h2>
+          <div class="ornate-divider" aria-hidden="true"><span></span><i>❖</i><span></span></div>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="gallery-filters" role="tablist" aria-label="फोटो श्रेणियाँ">
+          <button type="button" class="filter-btn is-active" data-filter="सभी" role="tab" aria-selected="true">सभी</button>
+          <button type="button" class="filter-btn" data-filter="हमारी मुलाकात" role="tab" aria-selected="false">हमारी मुलाकात</button>
+          <button type="button" class="filter-btn" data-filter="सगाई समारोह" role="tab" aria-selected="false">सगाई समारोह</button>
+          <button type="button" class="filter-btn" data-filter="प्री-वेडिंग" role="tab" aria-selected="false">प्री-वेडिंग</button>
+          <button type="button" class="filter-btn" data-filter="हल्दी समारोह" role="tab" aria-selected="false">हल्दी समारोह</button>
+          <button type="button" class="filter-btn" data-filter="मेहंदी समारोह" role="tab" aria-selected="false">मेहंदी समारोह</button>
+          <button type="button" class="filter-btn" data-filter="विवाह की यादें" role="tab" aria-selected="false">विवाह की यादें</button>
+        </div>
+
+        <!-- Masonry Gallery Grid -->
+        <div id="gallery-masonry" class="gallery-masonry">
+          <!-- Populated dynamically via script.js with static markup fallback -->
+          <figure class="gallery-item" data-category="हमारी मुलाकात" data-index="0">
+            <button type="button" class="gallery-trigger" aria-label="हमारी मुलाकात की तस्वीर बड़ा करके देखें">
+              <img src="assets/images/gallery-meeting.svg" alt="हमारी मुलाकात - जयपुर का हेरिटेज क्षण" loading="lazy" />
+              <figcaption class="gallery-caption">
+                <span class="gallery-cat">हमारी मुलाकात</span>
+                <strong>पहली चाय की सुनहरी शाम</strong>
+              </figcaption>
+            </button>
+          </figure>
+          <figure class="gallery-item" data-category="सगाई समारोह" data-index="1">
+            <button type="button" class="gallery-trigger" aria-label="सगाई समारोह की तस्वीर बड़ा करके देखें">
+              <img src="assets/images/gallery-engagement.svg" alt="सगाई समारोह की यादगार तस्वीर" loading="lazy" />
+              <figcaption class="gallery-caption">
+                <span class="gallery-cat">सगाई समारोह</span>
+                <strong>अंगूठी एवं स्नेह का बंधन</strong>
+              </figcaption>
+            </button>
+          </figure>
+          <figure class="gallery-item" data-category="प्री-वेडिंग" data-index="2">
+            <button type="button" class="gallery-trigger" aria-label="प्री-वेडिंग की तस्वीर बड़ा करके देखें">
+              <img src="assets/images/gallery-prewedding.svg" alt="प्री-वेडिंग राजस्थानी महल छायाचित्र" loading="lazy" />
+              <figcaption class="gallery-caption">
+                <span class="gallery-cat">प्री-वेडिंग</span>
+                <strong>शाही झरोखों में सुनहरा सफर</strong>
+              </figcaption>
+            </button>
+          </figure>
+          <figure class="gallery-item" data-category="हल्दी समारोह" data-index="3">
+            <button type="button" class="gallery-trigger" aria-label="हल्दी समारोह की तस्वीर बड़ा करके देखें">
+              <img src="assets/images/gallery-haldi.svg" alt="हल्दी समारोह और गेंदे के फूल" loading="lazy" />
+              <figcaption class="gallery-caption">
+                <span class="gallery-cat">हल्दी समारोह</span>
+                <strong>शगुन की हल्दी और गेंदे के रंग</strong>
+              </figcaption>
+            </button>
+          </figure>
+          <figure class="gallery-item" data-category="मेहंदी समारोह" data-index="4">
+            <button type="button" class="gallery-trigger" aria-label="मेहंदी समारोह की तस्वीर बड़ा करके देखें">
+              <img src="assets/images/gallery-mehndi.svg" alt="मेहंदी समारोह के पारंपरिक रंग" loading="lazy" />
+              <figcaption class="gallery-caption">
+                <span class="gallery-cat">मेहंदी समारोह</span>
+                <strong>रची मेहंदी और उत्सव के गीत</strong>
+              </figcaption>
+            </button>
+          </figure>
+          <figure class="gallery-item" data-category="विवाह की यादें" data-index="5">
+            <button type="button" class="gallery-trigger" aria-label="विवाह की यादें की तस्वीर बड़ा करके देखें">
+              <img src="assets/images/gallery-wedding.svg" alt="पावन मंडप और सात फेरे" loading="lazy" />
+              <figcaption class="gallery-caption">
+                <span class="gallery-cat">विवाह की यादें</span>
+                <strong>पावन मंडप एवं सप्तपदी</strong>
+              </figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="gallery-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+      <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+      <div class="lightbox-dialog">
+        <button type="button" id="lightbox-close" class="lightbox-close" aria-label="बंद करें">✕</button>
+        <button type="button" id="lightbox-prev" class="lightbox-nav prev" aria-label="पिछली तस्वीर">‹</button>
+        <div class="lightbox-stage">
+          <img id="lightbox-img" src="" alt="" />
+          <div class="lightbox-meta">
+            <span id="lightbox-category" class="lightbox-cat"></span>
+            <h3 id="lightbox-title" class="lightbox-title"></h3>
+          </div>
+        </div>
+        <button type="button" id="lightbox-next" class="lightbox-nav next" aria-label="अगली तस्वीर">›</button>
+      </div>
+    </div>
+
+    <!-- SECTION 10: RSVP – अपनी उपस्थिति की स्वीकृति दें -->
+    <section id="rsvp" class="section rsvp-section">
+      <div class="container">
+        <div class="rsvp-panel zari-frame reveal-section">
+          <img src="assets/decorations/corner-flourish.svg" alt="" class="card-corner tl" aria-hidden="true" />
+          <img src="assets/decorations/corner-flourish.svg" alt="" class="card-corner tr" aria-hidden="true" />
+          <img src="assets/decorations/corner-flourish.svg" alt="" class="card-corner bl" aria-hidden="true" />
+          <img src="assets/decorations/corner-flourish.svg" alt="" class="card-corner br" aria-hidden="true" />
+
+          <div class="section-heading-wrap">
+            <span class="section-kicker">आदरपूर्वक निवेदन</span>
+            <h2 class="section-title">क्या आप हमारे इस शुभ अवसर पर पधारेंगे?</h2>
+            <div class="ornate-divider" aria-hidden="true"><span></span><i>❖</i><span></span></div>
+          </div>
+
+          <form id="rsvp-form" class="rsvp-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="rsvp-name">आपका शुभ नाम <span class="req">*</span></label>
+                <input type="text" id="rsvp-name" name="name" placeholder="उदाहरण: श्री राकेश अग्रवाल" required />
+                <span class="field-error" id="err-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="rsvp-email">ईमेल पता <span class="req">*</span></label>
+                <input type="email" id="rsvp-email" name="email" placeholder="उदाहरण: rakesh@example.com" required />
+                <span class="field-error" id="err-email" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="rsvp-phone">मोबाइल नंबर <span class="req">*</span></label>
+                <input type="tel" id="rsvp-phone" name="phone" placeholder="१० अंकों का मोबाइल नंबर" required />
+                <span class="field-error" id="err-phone" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="rsvp-guests">कितने सदस्य पधारेंगे? <span class="req">*</span></label>
+                <select id="rsvp-guests" name="guests" required>
+                  <option value="">कृपया संख्या चुनें</option>
+                  <option value="१">१ सदस्य</option>
+                  <option value="२">२ सदस्य</option>
+                  <option value="३">३ सदस्य</option>
+                  <option value="४">४ सदस्य</option>
+                  <option value="५+">५ या अधिक सदस्य</option>
+                </select>
+                <span class="field-error" id="err-guests" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-field full-width">
+              <span class="field-label">क्या आप समारोह में शामिल होंगे? <span class="req">*</span></span>
+              <div class="attendance-options" role="radiogroup" aria-label="उपस्थिति का चयन">
+                <label class="attendance-chip">
+                  <input type="radio" name="attending" value="हाँ, अवश्य पधारेंगे" checked />
+                  <span>हाँ, अवश्य पधारेंगे</span>
+                </label>
+                <label class="attendance-chip">
+                  <input type="radio" name="attending" value="क्षमा करें, उपस्थित नहीं हो पाएँगे" />
+                  <span>क्षमा करें, उपस्थित नहीं हो पाएँगे</span>
+                </label>
+              </div>
+              <span class="field-error" id="err-attending" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field full-width">
+              <label for="rsvp-wishes">नवयुगल के लिए शुभकामना संदेश <span class="req">*</span></label>
+              <textarea id="rsvp-wishes" name="wishes" rows="3" placeholder="वर-वधू के सुखमय वैवाहिक जीवन हेतु अपना स्नेह और आशीर्वाद लिखें..." required></textarea>
+              <span class="field-error" id="err-wishes" aria-live="polite"></span>
+            </div>
+
+            <div class="rsvp-actions">
+              <button type="submit" id="btn-accept" class="btn-royal-gold" data-choice="हाँ, अवश्य पधारेंगे">
+                <span class="btn-shimmer" aria-hidden="true"></span>
+                <span>हाँ, अवश्य पधारेंगे</span>
+              </button>
+              <button type="submit" id="btn-decline" class="btn-royal-outline" data-choice="क्षमा करें, उपस्थित नहीं हो पाएँगे">
+                <span>क्षमा करें, उपस्थित नहीं हो पाएँगे</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- Animated Success Message -->
+          <div id="rsvp-success" class="rsvp-success" hidden aria-live="polite">
+            <div class="success-lotus" aria-hidden="true">🪷</div>
+            <h3 class="success-title">आपकी उपस्थिति हमारे लिए अनमोल है। सादर धन्यवाद!</h3>
+            <p id="rsvp-success-summary" class="success-summary"></p>
+            <button type="button" id="rsvp-edit-btn" class="btn-royal-outline">अपना विवरण पुनः संपादित करें</button>
+          </div>
+
+          <!-- Saved Wishes Showcase -->
+          <div id="saved-wishes-wrap" class="saved-wishes-wrap" hidden>
+            <h3 class="wishes-heading">प्राप्त स्नेह एवं शुभकामनाएँ</h3>
+            <div id="saved-wishes-list" class="saved-wishes-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 11: BLESSINGS SECTION – आपका आशीर्वाद -->
+    <section id="blessings" class="section blessings-section">
+      <div class="container">
+        <div class="blessings-panel zari-frame reveal-section">
+          <div class="blessings-diyas" aria-hidden="true">
+            <span class="mini-diya-glow">🪔</span>
+            <img src="assets/decorations/kalash.svg" alt="" class="blessings-kalash" />
+            <span class="mini-diya-glow">🪔</span>
+          </div>
+
+          <h2 class="blessings-heading">आपका स्नेह और आशीर्वाद ही हमारा सबसे बड़ा उपहार है।</h2>
+          <p class="blessings-desc">
+            इस शुभ अवसर पर आपकी गरिमामयी उपस्थिति हमारे लिए अत्यंत हर्ष और सौभाग्य का विषय होगी। आप सपरिवार पधारकर वर-वधू को अपना स्नेह एवं आशीर्वाद प्रदान करें।
+          </p>
+
+          <div class="ornate-divider" aria-hidden="true"><span></span><i>❖</i><span></span></div>
+
+          <div class="hosts-signature">
+            <p class="hosts-label">दर्शनाभिलाषी एवं विनीत</p>
+            <p class="hosts-names" id="blessings-hosts">समस्त शर्मा एवं वर्मा परिवार</p>
+            <p class="hosts-place">जयपुर, राजस्थान</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Royal Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-mantra">॥ शुभम् भवतु • मंगलम् भगवान विष्णु ॥</p>
+      <p class="footer-couple" id="footer-couple-line">आयुष शर्मा एवं काव्या वर्मा • १५ फरवरी २०२७</p>
+      <p class="footer-note">सस्नेह आमंत्रण के साथ पधारने की प्रतीक्षा में</p>
+    </div>
+  </footer>
+
+  <!-- GSAP & ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
